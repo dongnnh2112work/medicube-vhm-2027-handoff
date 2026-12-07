@@ -1,0 +1,180 @@
+[
+  {
+    "op": "update-text",
+    "element": "p9_tag",
+    "text": "True to your skin. True to your glow."
+  },
+  {
+    "op": "style-text",
+    "element": "p9_tag",
+    "font_family": "Fraunces",
+    "font_size": 21,
+    "bold": true,
+    "italic": true,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "p9_tagvi",
+    "text": "Đúng điệu làn da, tỏa rạng chất riêng."
+  },
+  {
+    "op": "style-text",
+    "element": "p9_tagvi",
+    "font_family": "Inter",
+    "font_size": 13,
+    "bold": false,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008384000_74",
+    "text": "True to your skin. True to your glow."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008384000_74",
+    "font_family": "Fraunces",
+    "font_size": 19.5,
+    "bold": true,
+    "italic": true,
+    "color": "#C30E2E"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008386000_75",
+    "text": "Đúng điệu làn da, tỏa rạng chất riêng."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008386000_75",
+    "font_family": "Inter",
+    "font_size": 11.5,
+    "bold": true,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008389000_76",
+    "text": "Khớp tinh thần cá nhân hóa theo 5 tình trạng da,\ngiữ nhịp đối xứng dễ nhớ trên booth và clip KOL."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008389000_76",
+    "font_family": "Inter",
+    "font_size": 10.5,
+    "bold": false,
+    "color": "#6B4E53"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008394000_78",
+    "text": "OPTION 02 (TRẢI NGHIỆM POP-UP)"
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008394000_78",
+    "font_family": "Inter",
+    "font_size": 8.8,
+    "bold": true,
+    "color": "#6B4E53"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008396000_79",
+    "text": "Meet your skin. Find your glow."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008396000_79",
+    "font_family": "Fraunces",
+    "font_size": 19.5,
+    "bold": true,
+    "italic": true,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008400000_80",
+    "text": " "
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008400000_80",
+    "font_family": "Inter",
+    "font_size": 11.5,
+    "bold": true,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008404000_81",
+    "text": "Như lời mời bước vào quầy thử trực tiếp 5 dòng sản phẩm\nđể tự tìm routine hợp nhất với làn da mình."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008404000_81",
+    "font_family": "Inter",
+    "font_size": 10.5,
+    "bold": false,
+    "color": "#6B4E53"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008408000_83",
+    "text": "OPTION 03 (KHÍ CHẤT & PHONG CÁCH)"
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008408000_83",
+    "font_family": "Inter",
+    "font_size": 8.8,
+    "bold": true,
+    "color": "#6B4E53"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008410000_84",
+    "text": "Hear your skin. Wear your glow."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008410000_84",
+    "font_family": "Fraunces",
+    "font_size": 19.5,
+    "bold": true,
+    "italic": true,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008417000_85",
+    "text": "Chăm da chuẩn ý, khí chất rạng ngời."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008417000_85",
+    "font_family": "Inter",
+    "font_size": 11.5,
+    "bold": true,
+    "color": "#231815"
+  },
+  {
+    "op": "update-text",
+    "element": "textbox_1796644343008419000_86",
+    "text": "Nhấn sự tự tin khi làn da khỏe đẹp tự thân trở thành điểm sáng\ncủa phong cách, rất hợp thần thái KOL."
+  },
+  {
+    "op": "style-text",
+    "element": "textbox_1796644343008419000_86",
+    "font_family": "Inter",
+    "font_size": 10.5,
+    "bold": false,
+    "color": "#6B4E53"
+  },
+  {
+    "op": "set-notes",
+    "slide": "slide_1796644343008362000_65",
+    "text": "Slide này trình bày 3 phương án tagline song ngữ cùng cấu trúc 2 vế đối xứng để chọn chốt cho Glow Your Way. Option 1 đi theo mạch cá nhân hóa 5 tình trạng da, Option 2 mở lời mời bước vào trải nghiệm tại pop-up (phần tiếng Việt để trống chờ chốt thêm), còn Option 3 nghiêng về khí chất và phong thái tự tin của KOL."
+  }
+]
